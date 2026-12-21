@@ -1,0 +1,8 @@
+venv/
+input/
+output/
+temp/
+__pycache__/
+*.mp4
+*.wav
+*.srt
