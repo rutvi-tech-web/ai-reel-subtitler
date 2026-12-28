@@ -141,3 +141,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+# --- Accuracy & Performance Tuning Defaults ---
+DEFAULT_BEAM_SIZE = 5
+DEFAULT_VAD_FILTER = True
+DEFAULT_NO_SPEECH_THRESHOLD = 0.6
+DEFAULT_CONDITION_ON_PREV_TEXT = False
