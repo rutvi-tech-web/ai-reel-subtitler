@@ -198,3 +198,7 @@ with col2:
         st.markdown("</div>", unsafe_allow_html=True)
     else:
         st.info("👈 Upload a video file first to unlock generating subtitles!")
+@st.cache_resource
+def get_cached_whisper(model_size):
+    from faster_whisper import WhisperModel
+    return WhisperModel(model_size, device='cpu', compute_type='int8')
