@@ -6,3 +6,8 @@ __pycache__/
 *.mp4
 *.wav
 *.srt
+input/
+output/
+temp/
+__pycache__/
+venv/
