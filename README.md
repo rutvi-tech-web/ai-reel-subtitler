@@ -17,3 +17,7 @@ An open-source, free-to-use Python automation tool that extracts audio from vide
    ```bash
    git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
    cd YOUR_REPO_NAME
+## Recent Improvements
+- Added Streamlit resource caching for faster Whisper model loading.
+- Added tuning defaults for VAD filtering, beam size, and no-speech threshold.
+- Updated .gitignore to exclude local media and cache directories.
