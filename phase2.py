@@ -153,3 +153,10 @@ def clean_subtitle_text(text: str) -> str:
     text = re.sub(r'\s+', ' ', text).strip()
     text = re.sub(r'\s+([.,!?])', r'\1', text)
     return text
+
+LANGUAGE_PROMPTS = {
+    'hi': 'Yeh ek Hindi aur Hinglish conversational video hai.',
+    'en': 'This is a clear, well-punctuated English video transcript.',
+    'gu': 'Aa ek Gujarati conversational video che.',
+    'auto': 'Multilingual conversational subtitles with proper punctuation.',
+}
