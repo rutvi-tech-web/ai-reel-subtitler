@@ -202,3 +202,6 @@ with col2:
 def get_cached_whisper(model_size):
     from faster_whisper import WhisperModel
     return WhisperModel(model_size, device='cpu', compute_type='int8')
+
+with st.expander('?? Tips for Best Subtitle Accuracy'):
+    st.markdown('- Use **small** or **medium** model for noisy or Hinglish audio.\n- Enter a language code (e.g. hi, en) instead of auto-detect for faster accuracy.\n- Keep **Words per screen** at 2-3 for viral Reel-style pacing.')
