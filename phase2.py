@@ -146,3 +146,10 @@ DEFAULT_BEAM_SIZE = 5
 DEFAULT_VAD_FILTER = True
 DEFAULT_NO_SPEECH_THRESHOLD = 0.6
 DEFAULT_CONDITION_ON_PREV_TEXT = False
+
+import re
+
+def clean_subtitle_text(text: str) -> str:
+    text = re.sub(r'\s+', ' ', text).strip()
+    text = re.sub(r'\s+([.,!?])', r'\1', text)
+    return text
