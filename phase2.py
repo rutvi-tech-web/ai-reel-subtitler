@@ -160,3 +160,8 @@ LANGUAGE_PROMPTS = {
     'gu': 'Aa ek Gujarati conversational video che.',
     'auto': 'Multilingual conversational subtitles with proper punctuation.',
 }
+
+def clamp_word_timing(start: float, end: float, min_duration: float = 0.12) -> tuple:
+    if end - start < min_duration:
+        end = start + min_duration
+    return round(start, 2), round(end, 2)
