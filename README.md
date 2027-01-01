@@ -21,3 +21,8 @@ An open-source, free-to-use Python automation tool that extracts audio from vide
 - Added Streamlit resource caching for faster Whisper model loading.
 - Added tuning defaults for VAD filtering, beam size, and no-speech threshold.
 - Updated .gitignore to exclude local media and cache directories.
+
+## Upcoming Features
+- 9:16 Vertical Auto-Crop toggle in Streamlit UI
+- Dynamic Karaoke word-by-word highlight presets
+- Direct .SRT export alongside burned-in MP4
