@@ -165,3 +165,6 @@ def clamp_word_timing(start: float, end: float, min_duration: float = 0.12) -> t
     if end - start < min_duration:
         end = start + min_duration
     return round(start, 2), round(end, 2)
+
+def get_vertical_crop_filter(target_w: int = 1080, target_h: int = 1920) -> str:
+    return f'crop=ih*9/16:ih,scale={target_w}:{target_h}'
