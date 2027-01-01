@@ -168,3 +168,9 @@ def clamp_word_timing(start: float, end: float, min_duration: float = 0.12) -> t
 
 def get_vertical_crop_filter(target_w: int = 1080, target_h: int = 1920) -> str:
     return f'crop=ih*9/16:ih,scale={target_w}:{target_h}'
+
+KARAOKE_HIGHLIGHT = {
+    'active_color': '&H0000FFFF&',
+    'inactive_color': '&H00FFFFFF&',
+    'pop_scale': 115,
+}
