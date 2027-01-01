@@ -174,3 +174,6 @@ KARAOKE_HIGHLIGHT = {
     'inactive_color': '&H00FFFFFF&',
     'pop_scale': 115,
 }
+
+def sanitize_filename(name: str) -> str:
+    return re.sub(r'[^a-zA-Z0-9._-]', '_', name)
